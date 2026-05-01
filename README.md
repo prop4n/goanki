@@ -45,7 +45,6 @@ deck.AddNote(anki.NewNote(anki.ClozeModel(),
 
 ```go
 model := anki.NewModel(
-    9999999999,
     "Vocabulary",
     []anki.Field{
         {Name: "Word"},
@@ -67,7 +66,7 @@ model := anki.NewModel(
 ).WithCSS(".card { font-family: Arial; font-size: 20px; }")
 ```
 
-Model IDs must be stable integers. Changing them causes Anki to treat the content as a new note type on the next import.
+Model names must be stable. Changing a name causes Anki to treat the content as a new note type on the next import.
 
 ## Media files
 
