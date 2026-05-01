@@ -1,0 +1,12 @@
+# Binaries
+bin/
+*.apkg
+
+# Test artifacts
+*.anki2
+*.test
+*.out
+
+# Go workspace
+go.work
+go.work.sum
